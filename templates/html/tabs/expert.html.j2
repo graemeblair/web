@@ -1,4 +1,4 @@
-{% macro press(stage) %}{% if stage.get('press') %}<div class="stage-press">News: {% for item in stage.press %}<a href="{{ item.url }}">{{ item.outlet }}</a>{% if not loop.last %} &middot; {% endif %}{% endfor %}</div>{% endif %}{% endmacro %}
+{% macro press(stage) %}{% if stage.get('press') %}<div class="stage-press">Media: {% for item in stage.press %}<a href="{{ item.url }}">{{ item.outlet }}</a>{% if not loop.last %} &middot; {% endif %}{% endfor %}</div>{% endif %}{% endmacro %}
               <div class="row d-flex justify-content-center">
                 <div class="col-12 col-lg-8">
                   <h1>Expert work</h1>
