@@ -1,0 +1,120 @@
+# Conferences and invited talks. CV only: the website does not render them.
+#
+# Every talk appears in the private CV. A talk with `public: false` is left out
+# of the public CV, the one published at graemeblair.com/GraemeBlair-CV.pdf.
+# A year whose talks are all private is dropped from the public CV entirely.
+#
+#   - Some venue                         # public (the default)
+#   - {name: Some venue, public: false}  # private CV only
+#
+# This repository is public, so `public: false` keeps a talk off the website
+# and the public PDF. It does not make the text secret.
+#
+# Within a year, talks render in the order listed, joined by semicolons.
+
+years:
+  - year: 2026
+    talks:
+      - "Immigration Law Teachers and Scholars Workshop, Duke"
+  - year: 2025
+    talks:
+      - "MIT"
+  - year: 2023
+    talks:
+      - "Yale"
+      - "Institute For Advanced Study in Toulouse"
+      - "Paris Dauphine University"
+      - "Syracuse"
+  - year: 2022
+    talks:
+      - "Committee on Law and Justice, The National Academies of Sciences, Engineering, and Medicine"
+      - "UC Berkeley Center for African Studies"
+      - "UNU World Institute for Development Economics Research (WIDER)"
+      - "DCAF Geneva Centre for Security Sector Reform"
+      - "APSA"
+      - "USC"
+      - "Northwestern Global Poverty Action Lab"
+      - "CEGA Evidence to Action meeting"
+      - "ESOC"
+      - "ITAM"
+      - "EGAP"
+      - "Australian Society for Quantitative Political Science (Keynote address)"
+  - year: 2021
+    talks:
+      - "Montréal Methods Workshop"
+      - "EGAP Methods Workshop"
+      - "United States Institute of Peace"
+  - year: 2020
+    note: "* cancelled due to COVID-19"
+    talks:
+      - "Berkeley Africa Colloquium"
+      - "NYU CESS"
+      - "EGAP*"
+      - "OECD Responsible Mining meeting*"
+      - "Stanford Comparative Politics Workshop*"
+      - "Innovations for Poverty Action Measurement meeting*"
+      - "ESOC"
+      - "Berkeley Center for Effective Global Action"
+      - "APSA"
+      - "BITSS RT-2 Workshop"
+      - "U.K. Dept. for International Development"
+      - "Stanford Political Science Workshop"
+      - "Evidence in Governance and Politics"
+      - "FHI 360"
+      - "Innovations for Poverty Action"
+      - "USAID Development Innovations Venture"
+  - year: 2019
+    talks:
+      - "Strategy and the Business Environment Conference"
+      - "Empirical Studies of Conflict Conference (ESOC)"
+      - "Northwestern Experiments Conference"
+      - "APSA"
+      - "BITSS RT-2 Workshop, World Bank"
+      - "Workshop in Experimental Social Sciences, Florence"
+      - "EGAP"
+      - "UBC Vancouver School of Economics"
+  - year: 2018
+    talks:
+      - "Northwestern University, Q-Center"
+      - "APSA"
+      - "Facebook"
+      - "PRG, Washington"
+      - "PRG, Accra, Ghana"
+      - "BITSS RT-2 Workshop"
+  - year: 2017
+    talks:
+      - "U.K. Dept. for International Development"
+      - "BITSS Annual Meeting"
+      - "Project on Resources and Governance Conference, UCLA"
+  - year: 2016
+    talks:
+      - "U.S. Dept. of State"
+      - "Southern California Methods Workshop, UCSD"
+      - "APSA"
+      - "EGAP"
+  - year: 2015
+    talks:
+      - "APSA"
+  - year: 2014
+    talks:
+      - "Polmeth"
+      - "APSA"
+  - year: 2013
+    talks:
+      - "MPSA"
+      - "Polmeth"
+      - "APSA"
+  - year: 2012
+    talks:
+      - "International Studies Association"
+      - "Midwest Political Science Association (MPSA)"
+      - "Contemporary African Political Economy Research Seminar"
+      - "Polmeth"
+      - "APSA"
+      - "Harvard-MIT-Yale Civil Conflict and Political Violence Conference"
+  - year: 2011
+    talks:
+      - "NYU Center for Experimental Social Science conference (CESS)"
+      - "Princeton Conference on New Methods and Applications in Comparative and IR"
+      - "Society for Political Methodology (Polmeth)"
+      - "American Political Science Association (APSA)"

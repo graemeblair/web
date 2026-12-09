@@ -304,3 +304,30 @@ def targets(item: dict, target: str) -> bool:
 
 def for_target(items: list[dict], target: str) -> list[dict]:
     return [item for item in items if targets(item, target)]
+
+
+EDITIONS = ("public", "private")
+
+
+def talk_years(years: list[dict], edition: str) -> list[dict]:
+    """The talks in content/talks.yml that belong in one edition of the CV.
+
+    A talk is a plain string (public) or `{name, public}`. The private edition
+    keeps everything; the public one drops `public: false` talks, then any year
+    they leave empty, so a year of only private talks never shows as "2024:".
+    """
+    if edition not in EDITIONS:
+        raise ValueError(f"unknown CV edition {edition!r}")
+    out = []
+    for year in years:
+        names = []
+        for talk in year["talks"]:
+            if isinstance(talk, str):
+                name, public = talk, True
+            else:
+                name, public = talk["name"], talk.get("public", True)
+            if edition == "private" or public:
+                names.append(name)
+        if names:
+            out.append({"year": year["year"], "note": year.get("note"), "talks": names})
+    return out

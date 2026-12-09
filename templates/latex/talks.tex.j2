@@ -1,0 +1,10 @@
+<<# Conferences and invited talks, from content/talks.yml. `edition` is
+    'public' or 'private'; a talk with `public: false` appears only in the
+    private edition, and a year left with no talks is dropped. #>>
+\begin{indnt}
+<<% set years = talks.years | talk_years(edition) %>>
+<<% for y in years %>>
+<<< y.year >>>: <<< y.talks | join('; ') >>><<% if y.note %>>. <<< y.note >>><<% endif %>><<% if not loop.last %>>\\[.35em]<<% endif %>>
+
+<<% endfor %>>
+\end{indnt}

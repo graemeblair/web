@@ -2,6 +2,7 @@
 """Build graemeblair.com and the CV source from content/*.yml.
 
     python build.py                  # render everything into _site/
+                                     # (and the private CV into _private/)
     python build.py --escape-report  # list characters with no LaTeX mapping
 
 Output goes to `_site/` and is never committed. `index.html` and
@@ -76,6 +77,14 @@ def build(out: Path) -> None:
 
     tex = latex_target.write(content, out)
     print(f"latex:   {tex.relative_to(REPO)} ({len(tex.read_bytes()):,} bytes)")
+
+    # The private edition adds talks marked `public: false`. It goes beside
+    # _site/, never inside it: the whole of _site/ is uploaded to GitHub Pages.
+    private_dir = out.parent / "_private"
+    if private_dir.exists():
+        shutil.rmtree(private_dir)
+    private = latex_target.write(content, private_dir, edition="private")
+    print(f"private: {private.relative_to(REPO)} ({len(private.read_bytes()):,} bytes)")
 
 
 def main(argv: list[str] | None = None) -> int:

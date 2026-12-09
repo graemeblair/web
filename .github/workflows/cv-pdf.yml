@@ -47,8 +47,8 @@ jobs:
           set -euo pipefail
           pip install -r requirements.txt
           python build.py
-          cp _site/GraemeBlair-CV.tex .
-          ls -l GraemeBlair-CV.tex
+          cp _site/GraemeBlair-CV.tex _private/GraemeBlair-CV-private.tex .
+          ls -l GraemeBlair-CV.tex GraemeBlair-CV-private.tex
 
       - name: Install fonts bundled in this repository
         run: |
@@ -167,6 +167,19 @@ jobs:
           set -euo pipefail
           latexmk -xelatex -halt-on-error -file-line-error -interaction=nonstopmode GraemeBlair-CV.tex
 
+      # The private edition adds talks marked `public: false` in
+      # content/talks.yml. It is compiled here and uploaded as its own artifact
+      # below; it must never be part of `cv-pdf`, which build-deploy.yml copies
+      # onto the website. A failure here does not hold up the public CV.
+      - name: Compile the private CV
+        id: private
+        continue-on-error: true
+        run: |
+          set -euo pipefail
+          latexmk -xelatex -halt-on-error -file-line-error -interaction=nonstopmode GraemeBlair-CV-private.tex
+          test -s GraemeBlair-CV-private.pdf
+          ls -l GraemeBlair-CV-private.pdf
+
       - name: Verify the PDF was typeset in the intended fonts
         run: |
           set -euo pipefail
@@ -194,4 +207,16 @@ jobs:
           path: |
             GraemeBlair-CV.pdf
             GraemeBlair-CV.log
+          if-no-files-found: warn
+
+      # Download from the run's summary page. Not published to the website, but
+      # on a public repository any signed-in GitHub user can download it.
+      - name: Upload private CV
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cv-pdf-private
+          path: |
+            GraemeBlair-CV-private.pdf
+            GraemeBlair-CV-private.log
           if-no-files-found: warn

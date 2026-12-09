@@ -18,6 +18,11 @@
 # one sub-bullet per stage (D.N.N.'s two district-court motions); the CV still
 # renders each stage as its own line.
 #
+# A stage's `press` lists news coverage of the ruling at that posture, one
+# entry per outlet. The site names the outlet only, never the headline, on a
+# "News:" line under the stage; the CV does not render it. Prefer a national
+# outlet for a national story and the best local one otherwise.
+#
 # Roles are a controlled vocabulary rather than free text. Each phrasing is
 # written once, below, so every matter with the same role reads identically --
 # which was not true before: Stanford Daily said "Expert declaration for amicus
@@ -103,16 +108,27 @@ cases:
         court: U.S. District Court for the Southern District of Indiana
         documents:
           - {label: Order, url: "https://www.aclu-il.org/app/uploads/2026/06/55-Order-Releasing-Salah.pdf"}
+        press:
+          - {outlet: AP, url: "https://apnews.com/article/ice-mosque-medical-detention-immigration-e8af11d58d714091c72d65e4186d9d83"}
+          - {outlet: Wisconsin Public Radio, url: "https://www.wpr.org/news/milwaukee-muslim-leader-sarsour-ordered-released-bail-immigration"}
 
-  # Putative class action filed September 9, 2026, No. 1:26-cv-03579 (D. Md.).
-  # Nothing is in RECAP yet; add a `documents` entry for the declaration when
-  # one is available.
+  # Class action filed September 9, 2026, No. 1:26-cv-03579 (D. Md.). The
+  # order (December 2, 2026) grants the preliminary injunction and certifies
+  # the class; the opinion followed on December 4. The declaration itself is
+  # not in RECAP yet; add it to `documents` when it is.
   - case: Guzmán v. U.S. Department of Homeland Security
     group: street
     stages:
       - role: declaration
         date: 2026-09
         court: U.S. District Court for the District of Maryland
+        documents:
+          - {label: Opinion, url: "https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.66.0.pdf"}
+          - {label: Order, url: "https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.65.0.pdf"}
+        press:
+          - {outlet: Washington Post, url: "https://www.washingtonpost.com/dc-md-va/2026/12/02/federal-judge-limits-warrantless-ice-arrests-maryland/"}
+          - {outlet: Baltimore Banner, url: "https://www.thebanner.com/politics-power/state-government/ice-arrests-warrants-maryland-immigration-CBXOCOBXKVA3RJUNKPGSLLBHJA/"}
+          - {outlet: Baltimore Sun, url: "https://www.baltimoresun.com/2026/12/02/federal-judge-restricts-ice-warrantless-arrests-maryland/"}
 
   - case: Peralta v. Department of Homeland Security
     group: street
@@ -129,6 +145,11 @@ cases:
         court: U.S. District Court for the Northern District of California
         documents:
           - {label: Order, url: "https://storage.courtlistener.com/recap/gov.uscourts.cand.453807/gov.uscourts.cand.453807.205.0.pdf"}
+        press:
+          - {outlet: AP, url: "https://apnews.com/article/judge-rules-against-immigration-courthouse-arrests-e99e8e3a27647a716917217cc1c207ab"}
+          - {outlet: CNN, url: "https://www.cnn.com/2026/06/23/politics/judge-blocks-trump-policy-arrests-immigration-courts"}
+          - {outlet: CBS News, url: "https://www.cbsnews.com/news/judge-blocks-trump-administration-immigration-court-arrests/"}
+          - {outlet: San Francisco Chronicle, url: "https://www.sfchronicle.com/bayarea/article/ice-courthouse-arrests-22317829.php"}
 
   # Ongoing, so it has a start year and no end. Dated 2025-12 purely for
   # ordering, which keeps it exactly where the CV has always had it -- after
@@ -156,6 +177,8 @@ cases:
         documents:
           - {label: Opinion, url: "https://storage.courtlistener.com/recap/gov.uscourts.mdd.582507/gov.uscourts.mdd.582507.170.0_3.pdf"}
           - {label: Order, url: "https://storage.courtlistener.com/recap/gov.uscourts.mdd.582507/gov.uscourts.mdd.582507.171.0_1.pdf"}
+        press:
+          - {outlet: Baltimore Banner, url: "https://www.thebanner.com/politics-power/national-politics/judge-ice-limit-detainees-baltimore-holding-room-TH3JIQ4BVVCA5EX745KCO55PFI/"}
       - role: report_enforce_pi
         date: 2026-08
         court: U.S. District Court for the District of Maryland
@@ -168,6 +191,9 @@ cases:
         court: U.S. District Court for the District of Maryland
         documents:
           - {label: Order, url: "https://storage.courtlistener.com/recap/gov.uscourts.mdd.582507/gov.uscourts.mdd.582507.231.0.pdf"}
+        press:
+          - {outlet: Baltimore Banner, url: "https://www.thebanner.com/community/ice-baltimore-hold-room-judge-violation-DA6M2F6QTZBLJPV4IBMSQ3LVI4/"}
+          - {outlet: Daily Record, url: "https://thedailyrecord.com/2026/09/28/baltimore-ice-hold-room-overcrowding-violations/"}
 
   # The CV omitted David Hausman here; the site credited him.
   - case: Stanford Daily Publishing Corporation et al. v. Rubio et al.
@@ -180,6 +206,10 @@ cases:
         documents:
           - {label: Amicus brief, url: "https://storage.courtlistener.com/recap/gov.uscourts.cand.454120/gov.uscourts.cand.454120.41.1.pdf", cv_link: true}
           - {label: Decision, url: "https://storage.courtlistener.com/recap/gov.uscourts.cand.454120/gov.uscourts.cand.454120.108.0.pdf"}
+        press:
+          - {outlet: New York Times, url: "https://www.nytimes.com/2026/08/28/us/politics/trump-stanford-students-deport-constitution.html"}
+          - {outlet: San Francisco Chronicle, url: "https://www.sfchronicle.com/bayarea/article/stanford-daily-lawsuit-22408608.php"}
+          - {outlet: KQED, url: "https://www.kqed.org/news/12097515/trump-cannot-deport-students-for-criticizing-israel-judge-rules"}
 
   # Only the appellate posture is on record here.
   - case: Khan Suri v. Trump et al.
@@ -192,6 +222,8 @@ cases:
         documents:
           - {label: Amicus brief, url: "https://storage.courtlistener.com/recap/gov.uscourts.ca4.178756/gov.uscourts.ca4.178756.50.1.pdf", cv_link: true}
           - {label: Opinion, url: "https://storage.courtlistener.com/recap/gov.uscourts.ca4.178756/gov.uscourts.ca4.178756.133.0.pdf"}
+        press:
+          - {outlet: Washington Post, url: "https://www.washingtonpost.com/dc-md-va/2026/07/24/georgetown-scholar-detained-by-ice-can-remain-free-court-rules/"}
 
   - case: Mahdawi v. Trump et al.
     group: foreign-policy
@@ -204,6 +236,10 @@ cases:
           - {label: Amicus brief, url: "https://storage.courtlistener.com/recap/gov.uscourts.vtd.39338/gov.uscourts.vtd.39338.23.1.pdf", cv_link: true}
           - {label: Declaration, url: "https://storage.courtlistener.com/recap/gov.uscourts.vtd.39338/gov.uscourts.vtd.39338.23.2.pdf"}
           - {label: Order, url: "https://storage.courtlistener.com/recap/gov.uscourts.vtd.39338/gov.uscourts.vtd.39338.54.0.pdf"}
+        press:
+          - {outlet: Washington Post, url: "https://www.washingtonpost.com/nation/2025/04/30/columbia-student-ice-mohsen-mahdawi-released/"}
+          - {outlet: NPR, url: "https://www.npr.org/2025/04/30/nx-s1-5382306/mohsen-madawi-released-ice-columbia-university-activist-judge"}
+          - {outlet: VTDigger, url: "https://vtdigger.org/2025/04/30/judge-releases-detained-palestinian-vermonter/"}
       - role: declaration_amicus
         date: 2025-08
         court: U.S. Court of Appeals for the Second Circuit
@@ -211,6 +247,10 @@ cases:
         documents:
           - {label: Amicus brief, url: "https://assets.aclu.org/live/uploads/2025/04/157.2-Immigration-Lawyers-Profs-and-Scholars-Amicus-Brief.pdf", cv_link: true}
           - {label: Opinion, url: "https://ww3.ca2.uscourts.gov/decisions/OPN/25-1113_complete_opn.pdf"}
+        press:
+          - {outlet: AP, url: "https://apnews.com/article/mohsen-mahdawi-mahmoud-khalil-vermont-palestinian-protest-14be7729efb59c6cd33205da55c14740"}
+          - {outlet: CNN, url: "https://www.cnn.com/2026/07/21/us/mohsen-mahdawi-appeals-court-reversal"}
+          - {outlet: VTDigger, url: "https://vtdigger.org/2026/07/21/federal-appeals-court-overturns-vermont-judges-ruling-that-released-mohsen-mahdawi/"}
 
   # Two declarations a few weeks apart: Exhibit 15 to the motion to certify the
   # Suspicionless Stop Class (ECF 140, August 7, 2025) and Exhibit 1 to the
@@ -234,6 +274,8 @@ cases:
         court: U.S. Court of Appeals for the Ninth Circuit
         documents:
           - {label: Opinion, url: "https://cdn.ca9.uscourts.gov/datastore/opinions/2026/08/28/25-2204.pdf"}
+        press:
+          - {outlet: Law360, url: "https://www.law360.com/articles/2519386"}
 
   - case: Chung v. Trump
     group: foreign-policy
@@ -245,6 +287,8 @@ cases:
         documents:
           - {label: Amicus brief, url: "https://storage.courtlistener.com/recap/gov.uscourts.nysd.639187/gov.uscourts.nysd.639187.28.1_1.pdf", cv_link: true}
           - {label: Order, url: "https://storage.courtlistener.com/recap/gov.uscourts.nysd.639187/gov.uscourts.nysd.639187.57.0.pdf"}
+        press:
+          - {outlet: Washington Post, url: "https://www.washingtonpost.com/education/2025/06/05/yunseo-chung-columbia-deportation-court/"}
 
   # One matter across three postures: filed in the District of New Jersey as
   # Khalil v. Joyce, captioned Khalil v. Trump on appeal to the Third Circuit,
@@ -260,6 +304,9 @@ cases:
         documents:
           - {label: Amicus brief, url: "https://ccrjustice.org/sites/default/files/attach/2025/03/110-1_3-24-25_Immigration-amicus-brief_w.pdf", cv_link: true}
           - {label: Decision, url: "https://storage.courtlistener.com/recap/gov.uscourts.njd.564334/gov.uscourts.njd.564334.299.0.pdf"}
+        press:
+          - {outlet: NBC News, url: "https://www.nbcnews.com/news/us-news/mahmoud-khalil-columbia-university-rcna212486"}
+          - {outlet: CBS News, url: "https://www.cbsnews.com/news/judge-rules-mahmoud-khalil-cannot-be-deported-based-on-rubio-determination/"}
       - role: declaration_amicus
         date: 2025-09
         court: U.S. Court of Appeals for the Third Circuit
@@ -267,6 +314,10 @@ cases:
         documents:
           - {label: Amicus brief, url: "https://assets.aclu.org/live/uploads/2025/03/2025.9.17-Immigr.-Law-Scholars.pdf", cv_link: true}
           - {label: Opinion, url: "https://www2.ca3.uscourts.gov/opinarch/252162p.pdf"}
+        press:
+          - {outlet: CNN, url: "https://www.cnn.com/2026/01/15/us/mahmoud-khalil-appeals-court-reversal"}
+          - {outlet: NBC News, url: "https://www.nbcnews.com/news/us-news/-palestinian-activist-mahmoud-khalils-freedom-jeopardized-court-ruling-rcna254342"}
+          - {outlet: CBS News, url: "https://www.cbsnews.com/news/mahmoud-khalil-appeals-court-ruling/"}
       # Filed August 21, 2026, No. 26-60344. No public document linked yet;
       # add a `documents` entry when one is available.
       - caption: Khalil v. Blanche

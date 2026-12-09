@@ -24,8 +24,9 @@ class TexLintError(ValueError):
     pass
 
 
-def render(content: dict) -> str:
-    return latex_env().get_template("cv.tex.j2").render(**content)
+def render(content: dict, edition: str = "public") -> str:
+    """`edition` is 'public' (published) or 'private' (adds `public: false` talks)."""
+    return latex_env().get_template("cv.tex.j2").render(**content, edition=edition)
 
 
 def lint(source: str) -> list[str]:
@@ -91,14 +92,15 @@ def lint(source: str) -> list[str]:
     return problems
 
 
-def write(content: dict, out: Path) -> Path:
-    source = render(content)
+def write(content: dict, out: Path, edition: str = "public") -> Path:
+    source = render(content, edition)
     problems = lint(source)
     if problems:
         raise TexLintError(
             "generated LaTeX failed lint:\n  " + "\n  ".join(problems[:20])
         )
-    target = out / "GraemeBlair-CV.tex"
+    name = "GraemeBlair-CV.tex" if edition == "public" else "GraemeBlair-CV-private.tex"
+    target = out / name
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(source, encoding="utf-8", newline="")
     return target

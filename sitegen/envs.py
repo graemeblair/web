@@ -35,7 +35,7 @@ from .filters import (
     authors, by_date_asc, by_date_desc, by_latest_stage_desc, by_year_desc,
     coauthors, court_runs, cv_link, cv_url, downloads, flatten_stages,
     for_target, groups_by_latest_stage_desc, month_year, rcirc, starred,
-    titlecase, volume_detail,
+    talk_years, titlecase, volume_detail,
 )
 from .markup import to_html, to_tex
 
@@ -115,5 +115,6 @@ def latex_env() -> Environment:
     env.filters["by_year_desc"] = by_year_desc
     env.filters["cv_url"] = cv_url
     env.filters["volume_detail"] = volume_detail
+    env.filters["talk_years"] = talk_years
     env.filters["for_target"] = lambda items: for_target(items, "cv")
     return env
