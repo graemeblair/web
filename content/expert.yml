@@ -40,6 +40,7 @@ roles:
   declaration: Declaration
   declaration_amicus: Declaration, amicus brief
   report_pi: Expert report, motion for preliminary injunction
+  declaration_pi: Declaration, motion for preliminary injunction
   report_enforce_pi: Expert report, motion to enforce preliminary injunction
   declaration_class_cert: Declaration, motion to certify class
   declaration_class_cert_reply: Declaration, reply in support of motion to certify class
@@ -114,15 +115,18 @@ cases:
 
   # Class action filed September 9, 2026, No. 1:26-cv-03579 (D. Md.). The
   # order (December 2, 2026) grants the preliminary injunction and certifies
-  # the class; the opinion followed on December 4. The declaration itself is
-  # not in RECAP yet; add it to `documents` when it is.
+  # the class; the opinion followed on December 4. The declaration is Exhibit B
+  # to the motion for preliminary injunction and to stay agency action (ECF
+  # 5-43), titled "Declaration of Graeme Blair" -- a declaration, not an
+  # expert report.
   - case: Guzmán v. U.S. Department of Homeland Security
     group: street
     stages:
-      - role: declaration
+      - role: declaration_pi
         date: 2026-09
         court: U.S. District Court for the District of Maryland
         documents:
+          - {label: Declaration, url: "https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.5.43.pdf"}
           - {label: Opinion, url: "https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.66.0.pdf"}
           - {label: Order, url: "https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.65.0.pdf"}
         press:
