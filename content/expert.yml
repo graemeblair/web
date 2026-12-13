@@ -101,6 +101,19 @@ cases:
         documents:
           - {label: Amicus brief, url: "https://www.supremecourt.gov/DocketPDF/25/25-886/423419/20260908155157217_Genalo%20-%20Data%20Analysts%20Amicus%20ISO%20Respondent.pdf", cv_link: true}
 
+  # Class action filed November 16, 2026, No. 1:26-cv-03777 (E.D. Va.,
+  # Alexandria Division). The declaration is an exhibit to the memorandum in
+  # support of the motion for preliminary injunction (ECF 32, November 24,
+  # 2026). The PI papers are not in RECAP yet; add a `documents` entry when
+  # one is available. Hearing on the PI and class certification motions is
+  # set for January 7, 2027.
+  - case: Centreville Immigration Forum v. U.S. Department of Homeland Security
+    group: street
+    stages:
+      - role: declaration_pi
+        date: 2026-11
+        court: U.S. District Court for the Eastern District of Virginia
+
   - case: Sarsour v. Swearingen
     group: foreign-policy
     stages:
