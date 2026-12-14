@@ -280,6 +280,12 @@ cases:
       - role: declaration_class_cert_reply
         date: 2025-08
         court: U.S. District Court for the Central District of California
+        # Coverage of the October 23, 2026 preliminary injunction and class
+        # certification. Those rulings resolved 2026 motions (ECF 632 and an
+        # August 4, 2026 class certification motion), not the August 2025
+        # motion these declarations supported.
+        press:
+          - {outlet: Los Angeles Times, url: "https://www.latimes.com/california/story/2026-10-29/federal-judge-blocks-racial-profiling-stops"}
 
   - case: Calderon v. Bondi
     group: cat
