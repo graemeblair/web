@@ -9,39 +9,55 @@
 #
 # `url` is the codebook, which is the documentation of record for the dataset.
 # `year` is when the codebook was first published.
+# `image` is a map drawn from the dataset, for the site only; `image_shows` says
+# what it maps, and is both the caption and the alt text.
 
 datasets:
   - name: CBP Border Patrol encounters
     authors: [Simone Horowitz, Phil Neff, Graeme Blair, David Hausman]
     url: https://deportationdata.org/docs/cbp/codebook-encounters.html
     year: 2026
+    image: /img/data-ddp-cbp.webp
+    image_shows: encounters by Border Patrol sector
 
   - name: ICE 287(g) agreements and jurisdictions
     authors: [Hayley Labia, Graeme Blair]
     url: https://deportationdata.org/docs/ice/codebook-287g.html
     year: 2026
+    image: /img/data-ddp-287g.webp
+    image_shows: places and facilities covered by active agreements
 
   - name: USCIS processed DACA and TPS data
     authors: [Graeme Blair, David Hausman, Phil Neff]
     url: https://deportationdata.org/docs/uscis/codebook-processed.html
     year: 2026
+    image: /img/data-ddp-uscis.webp
+    image_shows: applications by country of birth
 
   - name: ICE detention facilities
     authors: [Graeme Blair, Hayley Labia]
     url: https://deportationdata.org/docs/ice/codebook-facilities.html
     year: 2026
+    image: /img/data-ddp-facilities.webp
+    image_shows: facility locations
 
   - name: ICE field offices and areas of responsibility
     authors: [Graeme Blair]
     url: https://deportationdata.org/docs/ice/codebook-offices.html
     year: 2026
+    image: /img/data-ddp-offices.webp
+    image_shows: enforcement and removal offices and their areas of responsibility
 
   - name: EOIR processed case data
     authors: [Graeme Blair, David Hausman]
     url: https://deportationdata.org/docs/eoir/codebook-processed.html
     year: 2026
+    image: /img/data-ddp-eoir.webp
+    image_shows: removal cases by county
 
   - name: ICE processed enforcement data
     authors: [Graeme Blair, David Hausman, Phil Neff]
     url: https://deportationdata.org/docs/ice/codebook.html
     year: 2025
+    image: /img/data-ddp-ice.webp
+    image_shows: arrests by county
