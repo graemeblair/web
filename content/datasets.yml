@@ -1,4 +1,5 @@
-# Datasets. One record per dataset feeds the CV's Datasets section.
+# Datasets. One record per dataset feeds the CV's Datasets section
+# and the Deportation Data Project card on the site's Data tab, newest first.
 #
 # `authors` is the full list as the dataset's codebook on deportationdata.org
 # prints it, Graeme included, in the codebook's order. The order is a fact,
@@ -10,14 +11,29 @@
 # `year` is when the codebook was first published.
 
 datasets:
+  - name: CBP Border Patrol encounters
+    authors: [Simone Horowitz, Phil Neff, Graeme Blair, David Hausman]
+    url: https://deportationdata.org/docs/cbp/codebook-encounters.html
+    year: 2026
+
   - name: ICE 287(g) agreements and jurisdictions
     authors: [Hayley Labia, Graeme Blair]
     url: https://deportationdata.org/docs/ice/codebook-287g.html
     year: 2026
 
+  - name: USCIS processed DACA and TPS data
+    authors: [Graeme Blair, David Hausman, Phil Neff]
+    url: https://deportationdata.org/docs/uscis/codebook-processed.html
+    year: 2026
+
   - name: ICE detention facilities
     authors: [Graeme Blair, Hayley Labia]
     url: https://deportationdata.org/docs/ice/codebook-facilities.html
+    year: 2026
+
+  - name: ICE field offices and areas of responsibility
+    authors: [Graeme Blair]
+    url: https://deportationdata.org/docs/ice/codebook-offices.html
     year: 2026
 
   - name: EOIR processed case data

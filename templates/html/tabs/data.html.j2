@@ -9,6 +9,12 @@
                       <p class="card-text">
                         We collect and post public, anonymized U.S. government immigration enforcement datasets. We use the Freedom of Information Act to gather datasets directly from the government, and we also post datasets that the government has posted proactively or in response to others’ requests.
                       </p>
+                      <p class="card-text mb-2">Datasets I have created with the project:</p>
+                      <ul>
+{% for ds in datasets.datasets %}
+                        <li class="mb-2"><a href="{{ ds.url }}">{{ ds.name }}</a>{% if ds.authors | length > 1 %}, with {{ ds.authors | coauthors | authors }}{% endif %} ({{ ds.year }})</li>
+{% endfor %}
+                      </ul>
                       <a href="https://deportationdata.org" class="card-link">deportationdata.org</a>
                     </div>
                   </div>
