@@ -1,5 +1,6 @@
 # Datasets. One record per dataset feeds the CV's Datasets section
-# and the Deportation Data Project card on the site's Data tab, newest first.
+# and the Deportation Data Project card on the site's Data tab. The site shows them
+# in this order; the CV sorts them newest first.
 #
 # `authors` is the full list as the dataset's codebook on deportationdata.org
 # prints it, Graeme included, in the codebook's order. The order is a fact,
@@ -13,10 +14,20 @@
 # from the start and end dates in deportationdata.org's data/datasets.R, or the
 # codebook. "present" is for the two datasets DDP updates continually; the others
 # need a new end date when DDP posts a new release.
+# `includes` optionally names the tables in the dataset, for the site only.
 # `image` is a map drawn from the dataset, for the site only; `image_shows` says
 # what it maps, and is both the caption and the alt text.
 
 datasets:
+  - name: ICE processed enforcement data
+    authors: [Graeme Blair, David Hausman, Phil Neff]
+    url: https://deportationdata.org/docs/ice/codebook.html
+    year: 2025
+    includes: [arrests, detainers, detentions, removals]
+    covers: October 2022–August 2026
+    image: /img/data-ddp-ice.webp
+    image_shows: arrests by county
+
   - name: CBP Border Patrol encounters
     authors: [Simone Horowitz, Phil Neff, Graeme Blair, David Hausman]
     url: https://deportationdata.org/docs/cbp/codebook-encounters.html
@@ -64,11 +75,3 @@ datasets:
     covers: October 1997–present
     image: /img/data-ddp-eoir.webp
     image_shows: removal cases by county
-
-  - name: ICE processed enforcement data
-    authors: [Graeme Blair, David Hausman, Phil Neff]
-    url: https://deportationdata.org/docs/ice/codebook.html
-    year: 2025
-    covers: October 2022–August 2026
-    image: /img/data-ddp-ice.webp
-    image_shows: arrests by county
