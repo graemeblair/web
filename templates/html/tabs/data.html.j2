@@ -7,12 +7,12 @@
                         We collect and post public, anonymized U.S. government immigration enforcement datasets. We use the Freedom of Information Act to gather datasets directly from the government, and we also post datasets that the government has posted proactively or in response to others’ requests.
                       </p>
                       <p class="card-text"><a href="https://deportationdata.org" class="card-link">deportationdata.org</a></p>
-                      <p class="card-text">Datasets I have created with the project:</p>
                       <div class="row g-4">
 {% for ds in datasets.datasets %}
                         <div class="col-sm-6 col-lg-3">
                           <a href="{{ ds.url }}"><img src="{{ ds.image }}" class="img-fluid border mb-2" width="900" height="576" loading="lazy" alt="Map of {{ ds.image_shows }}"></a>
-                          <p class="mb-0"><a href="{{ ds.url }}">{{ ds.name }}</a>{% if ds.authors | length > 1 %}, with {{ ds.authors | coauthors | authors }}{% endif %} ({{ ds.year }})</p>
+                          <p class="mb-0"><a href="{{ ds.url }}">{{ ds.name }}</a>{% if ds.authors | length > 1 %}, with {{ ds.authors | coauthors | authors }}{% endif %}</p>
+                          <p class="small mb-0">Covers: {{ ds.covers }}</p>
                           <p class="small text-body-secondary mb-0">Map: {{ ds.image_shows }}</p>
                         </div>
 {% endfor %}

@@ -8,7 +8,11 @@
 # "with coauthors".
 #
 # `url` is the codebook, which is the documentation of record for the dataset.
-# `year` is when the codebook was first published.
+# `year` is when the codebook was first published. Only the CV shows it.
+# `covers` is the period the data describe, which the site shows instead. It comes
+# from the start and end dates in deportationdata.org's data/datasets.R, or the
+# codebook. "present" is for the two datasets DDP updates continually; the others
+# need a new end date when DDP posts a new release.
 # `image` is a map drawn from the dataset, for the site only; `image_shows` says
 # what it maps, and is both the caption and the alt text.
 
@@ -17,6 +21,7 @@ datasets:
     authors: [Simone Horowitz, Phil Neff, Graeme Blair, David Hausman]
     url: https://deportationdata.org/docs/cbp/codebook-encounters.html
     year: 2026
+    covers: October 2007–September 2026
     image: /img/data-ddp-cbp.webp
     image_shows: encounters by Border Patrol sector
 
@@ -24,6 +29,7 @@ datasets:
     authors: [Hayley Labia, Graeme Blair]
     url: https://deportationdata.org/docs/ice/codebook-287g.html
     year: 2026
+    covers: July 2002–present
     image: /img/data-ddp-287g.webp
     image_shows: places and facilities covered by active agreements
 
@@ -31,6 +37,7 @@ datasets:
     authors: [Graeme Blair, David Hausman, Phil Neff]
     url: https://deportationdata.org/docs/uscis/codebook-processed.html
     year: 2026
+    covers: DACA, August 2012–February 2026; TPS, January 2000–February 2026
     image: /img/data-ddp-uscis.webp
     image_shows: applications by country of birth
 
@@ -38,6 +45,7 @@ datasets:
     authors: [Graeme Blair, Hayley Labia]
     url: https://deportationdata.org/docs/ice/codebook-facilities.html
     year: 2026
+    covers: January 2025–March 2026
     image: /img/data-ddp-facilities.webp
     image_shows: facility locations
 
@@ -45,6 +53,7 @@ datasets:
     authors: [Graeme Blair]
     url: https://deportationdata.org/docs/ice/codebook-offices.html
     year: 2026
+    covers: offices as of September 2025
     image: /img/data-ddp-offices.webp
     image_shows: enforcement and removal offices and their areas of responsibility
 
@@ -52,6 +61,7 @@ datasets:
     authors: [Graeme Blair, David Hausman]
     url: https://deportationdata.org/docs/eoir/codebook-processed.html
     year: 2026
+    covers: October 1997–present
     image: /img/data-ddp-eoir.webp
     image_shows: removal cases by county
 
@@ -59,5 +69,6 @@ datasets:
     authors: [Graeme Blair, David Hausman, Phil Neff]
     url: https://deportationdata.org/docs/ice/codebook.html
     year: 2025
+    covers: October 2022–August 2026
     image: /img/data-ddp-ice.webp
     image_shows: arrests by county
